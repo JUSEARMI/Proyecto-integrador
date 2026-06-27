@@ -1,0 +1,313 @@
+/* ==========================================
+   1. RESET GENERAL Y DESPLAZAMIENTO SUAVE
+   ========================================== */
+html {
+    scroll-behavior: smooth; /* Hace que la navegación interna sea fluida */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Uso estricto del Modelo de Caja */
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #3f3f46;
+    background-color: #fdf4ff; /* Fondo general con un sutil aire rosa muy claro */
+    line-height: 1.6;
+}
+
+/* Contenedores de Sección Comunes */
+.section-container {
+    padding: 100px 20px 80px 20px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.bg-white { background-color: #ffffff; }
+.bg-light { background-color: #fae8ff; } /* Fondo alternado rosa pastel suave */
+
+/* ==========================================
+   2. REQUISITO: MENÚ CON FIXED Y FLEXBOX (Paleta Fucsia Elegante)
+   ========================================== */
+.main-header {
+    position: fixed; /* Posicionamiento Fijo */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 75px;
+    background-color: #2d061e; /* Fondo Ciruela/Fucsia Profundo muy elegante */
+    color: #ffffff;
+    display: flex; /* Organización indispensable con Flexbox */
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    z-index: 1000;
+    box-shadow: 0 4px 10px rgba(77, 7, 43, 0.15);
+}
+
+.navbar {
+    display: flex;
+    gap: 25px;
+}
+
+.navbar a {
+    color: #fbcfe8; /* Rosa claro para alta legibilidad */
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1rem;
+    padding: 8px 4px;
+    /* Micro-interacción: Preparación para transiciones */
+    transition: color 0.3s ease, border-bottom 0.3s ease;
+}
+
+/* Micro-interacción Visual usando la pseudo-clase :hover */
+.navbar a:hover {
+    color: #e879f9; /* Cambia a un Fucsia brillante al pasar el cursor */
+    border-bottom: 2px solid #e879f9;
+}
+
+/* ==========================================
+   3. REQUISITO: HERO SECTION (Gradiante Fucsia a Ciruela)
+   ========================================== */
+.hero-section {
+    position: relative; /* Contenedor padre de referencia */
+    margin-top: 75px;
+    min-height: 75vh;
+    background: linear-gradient(135deg, #2d061e 0%, #701a75 50%, #a21caf 100%); /* Degradado sofisticado */
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.hero-content h1 {
+    font-size: 2.8rem;
+    margin-bottom: 15px;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+.hero-content p {
+    color: #fdf4ff;
+    font-size: 1.15rem;
+    max-width: 650px;
+    margin: 0 auto 20px auto;
+}
+
+/* Estilo para tu lista ordenada original */
+.original-list-container {
+    background: rgba(255, 255, 255, 0.12);
+    padding: 20px;
+    border-radius: 8px;
+    display: inline-block;
+    margin: 20px 0;
+    text-align: left;
+    border: 1px solid rgba(253, 244, 255, 0.2);
+}
+
+.original-list-container h3 {
+    color: #ffffff;
+    font-size: 1.05rem;
+    margin-bottom: 8px;
+}
+
+.styled-list {
+    margin-left: 25px;
+    color: #fbcfe8; /* Tono rosa suave */
+    font-weight: bold;
+}
+
+/* Posicionamiento Absolute requerido */
+.badge-absolute {
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    background-color: #fdf4ff;
+    color: #701a75; /* Texto en fucsia oscuro */
+    padding: 6px 16px;
+    font-weight: bold;
+    border-radius: 20px;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* ==========================================
+   4. LAYOUT DE PRODUCTOS Y MEDIOS (FLEXBOX MULTIDIMENSIONAL)
+   ========================================== */
+.section-title {
+    font-size: 2rem;
+    margin-bottom: 40px;
+    color: #2d061e;
+    position: relative;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: #c026d3; /* Línea decorativa Fucsia */
+    margin: 8px auto 0 auto;
+    border-radius: 2px;
+}
+
+.products-layout {
+    display: flex; /* Flexbox principal de organización */
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    width: 100%;
+    max-width: 1100px;
+}
+
+.features-gallery {
+    display: flex; /* Flexbox secundario para las tarjetas */
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+}
+
+.card {
+    background: #fdf4ff;
+    flex: 1;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #fae8ff;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(112, 26, 117, 0.03);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card h3 {
+    color: #701a75;
+    margin-bottom: 10px;
+}
+
+/* Segunda micro-interacción: Escalar tarjeta al pasar el cursor */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(112, 26, 117, 0.08);
+    border-color: #e879f9;
+}
+
+/* Video Estilizado */
+.media-box { width: 100%; text-align: center; }
+.media-box h3 { color: #2d061e; margin-bottom: 15px; }
+.styled-video {
+    width: 100%;
+    max-width: 600px;
+    border-radius: 12px;
+    border: 4px solid #fae8ff;
+    box-shadow: 0 6px 15px rgba(112, 26, 117, 0.1);
+}
+
+/* Tabla Estilizada */
+.table-box { width: 100%; }
+.table-box h3 { color: #2d061e; text-align: center; margin-bottom: 15px; }
+.custom-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background: white;
+    box-shadow: 0 4px 12px rgba(112, 26, 117, 0.05);
+}
+.custom-table th, .custom-table td {
+    border: 1px solid #f3d8f5;
+    padding: 14px;
+    text-align: left;
+}
+.custom-table th { 
+    background-color: #701a75; /* Encabezado de tabla fucsia oscuro */
+    color: #ffffff; 
+    font-weight: 600; 
+}
+.rowspan-accent { 
+    background-color: #fdf4ff; 
+    font-weight: bold; 
+    color: #c026d3; /* Texto destacado de la celda combinada en Fucsia */
+    text-align: center; 
+}
+
+/* ==========================================
+   5. FORMULARIOS REUTILIZABLES
+   ========================================== */
+.form-container {
+    background: #ffffff;
+    width: 100%;
+    max-width: 450px;
+    padding: 35px;
+    border-radius: 16px;
+    border: 1px solid #fae8ff;
+    box-shadow: 0 10px 25px rgba(112, 26, 117, 0.05);
+}
+
+.form-container h2 { text-align: center; margin-bottom: 5px; color: #2d061e; }
+.form-subtitle { text-align: center; color: #86198f; margin-bottom: 25px; font-size: 0.9rem; }
+.input-group { margin-bottom: 18px; }
+.input-group label { display: block; margin-bottom: 6px; font-weight: 500; color: #4d072b; }
+.input-group input, .input-group select, .input-group textarea {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #f3d8f5;
+    border-radius: 8px;
+    font-size: 1rem;
+    background-color: #fdf4ff;
+    color: #2d061e;
+}
+.input-group input:focus, .input-group select:focus, .input-group textarea:focus {
+    outline: none;
+    border-color: #c026d3;
+    box-shadow: 0 0 0 3px rgba(192, 38, 211, 0.15);
+}
+
+.btn-primary, .btn-submit {
+    display: inline-block;
+    background-color: #c026d3; /* Color Primario Fucsia indispensable */
+    color: white;
+    padding: 12px 26px;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    text-align: center;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+.btn-submit { width: 100%; background-color: #2d061e; margin-top: 10px; }
+.btn-accent { background-color: #c026d3; } /* Estilo del botón de registro */
+
+.btn-primary:hover { background-color: #a21caf; }
+.btn-submit:hover { background-color: #4d072b; }
+.btn-accent:hover { background-color: #a21caf; }
+
+.main-footer { 
+    background-color: #2d061e; 
+    color: #fbcfe8; 
+    text-align: center; 
+    padding: 25px; 
+    font-size: 0.9rem; 
+}
+
+/* ==========================================
+   6. REQUISITO: DISEÑO RESPONSIVO (MEDIA QUERIES)
+   ========================================== */
+@media (max-width: 768px) {
+    .main-header { padding: 0 20px; }
+    .navbar { gap: 10px; }
+    .navbar a { font-size: 0.85rem; }
+    .hero-content h1 { font-size: 2rem; }
+    
+    /* Convierte las galerías horizontales Flexbox a bloques verticales en celular */
+    .features-gallery {
+        flex-direction: column;
+    }
+    
+    .card { max-width: 100%; }
+}

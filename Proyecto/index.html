@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Textiles del Mundo - Plataforma Integral</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            <h2>Textiles del Mundo</h2>
+        </div>
+        <nav class="navbar">
+            <a href="#inicio">Inicio</a>
+            <a href="#productos">Productos</a>
+            <a href="#login">Ingresar</a>
+            <a href="#registro">Registro</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero-section">
+        <div class="hero-content">
+            <h1>Importación de Fibras Exclusivas</h1>
+            <p>Dedicados a la importación de las mejores fibras naturales y sintéticas. Ofrecemos soluciones para confección de alta costura, hogar e industria.</p>
+            
+            <div class="original-list-container">
+                <h3>Nuestras Líneas Principales:</h3>
+                <ol class="styled-list">
+                    <li>Algodón Pima</li>
+                    <li>Lino Europeo</li>
+                    <li>Seda Natural</li>
+                </ol>
+            </div>
+            
+            <a href="#registro" class="btn-primary">Únete a nuestra red</a>
+        </div>
+        <div class="badge-absolute">Calidad Premium</div>
+    </section>
+
+    <section id="productos" class="section-container bg-white">
+        <h2 class="section-title">Catálogo Técnico y Multimedia</h2>
+        
+        <div class="products-layout">
+            
+            <div class="features-gallery">
+                <div class="card">
+                    <h3>Algodón Pima</h3>
+                    <p>Fibra de origen vegetal importada de Perú, ideal para camisetas y sábanas de alta durabilidad.</p>
+                </div>
+                <div class="card">
+                    <h3>Lino Europeo</h3>
+                    <p>Procedente de Bélgica. Frescura y elegancia natural inigualable para prendas de verano.</p>
+                </div>
+                <div class="card">
+                    <h3>Seda Natural</h3>
+                    <p>Exclusiva fibra de origen animal importada de China, la opción preferida para vestidos de gala.</p>
+                </div>
+            </div>
+
+            <div class="media-box">
+                <h3>Proceso de Selección en Planta</h3>
+                <video controls autoplay muted loop class="styled-video">
+                    <source src="C:\Users\jaria\Downloads\CESDE\Introduccion A La Programacion\Introduccion A La Programacion - Clase 4\taller\video\video-textiles.mp4" type="video/mp4">
+                    Tu navegador no soporta el video.
+                </video>
+            </div>
+
+            <div class="table-box">
+                <h3>Fichas de Origen y Suministro</h3>
+                <table class="custom-table">
+                    <caption>Clasificación Estructural de Fibras</caption>
+                    <thead>
+                        <tr>
+                            <th>Origen</th>
+                            <th>Nombre</th>
+                            <th>Uso Principal</th>
+                            <th>País</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td rowspan="2" class="rowspan-accent">VEGETAL</td>
+                            <td>ALGODÓN</td>
+                            <td>Camisetas y Sábanas</td>
+                            <td>Perú</td>
+                        </tr>
+                        <tr>
+                            <td>LINO</td>
+                            <td>Ropa de Verano</td>
+                            <td>Bélgica</td>
+                        </tr>
+                        <tr>
+                            <td class="rowspan-accent">ANIMAL</td>
+                            <td>SEDA</td>
+                            <td>Vestidos de Gala</td>
+                            <td>China</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="login" class="section-container bg-light">
+        <div class="form-container">
+            <h2>Portal de Clientes</h2>
+            <p class="form-subtitle">Ingresa tus credenciales para acceder al catálogo mayorista.</p>
+            <form>
+                <div class="input-group">
+                    <label for="login-email">Correo Electrónico</label>
+                    <input type="email" id="login-email" required placeholder="ejemplo@textiles.com">
+                </div>
+                <div class="input-group">
+                    <label for="login-password">Contraseña</label>
+                    <input type="password" id="login-password" required placeholder="********">
+                </div>
+                <button type="submit" class="btn-submit">Iniciar Sesión</button>
+            </form>
+        </div>
+    </section>
+
+    <section id="registro" class="section-container bg-white">
+        <div class="form-container">
+            <h2>Crear Cuenta de Aliado</h2>
+            <p class="form-subtitle">Regístrate para solicitar muestras y precios de importación.</p>
+            <form>
+                <div class="input-group">
+                    <label for="reg-name">Nombre Completo / Empresa</label>
+                    <input type="text" id="reg-name" required placeholder="Textiles S.A.S.">
+                </div>
+                <div class="input-group">
+                    <label for="reg-email">Correo Corporativo</label>
+                    <input type="email" id="reg-email" required placeholder="compras@empresa.com">
+                </div>
+                <div class="input-group">
+                    <label for="reg-password">Contraseña de Seguridad</label>
+                    <input type="password" id="reg-password" required placeholder="Crea una clave segura">
+                </div>
+                <button type="submit" class="btn-submit btn-accent">Registrarme</button>
+            </form>
+        </div>
+    </section>
+
+    <section id="contacto" class="section-container bg-light">
+        <div class="form-container">
+            <h2>Formulario de Cotización</h2>
+            <form>
+                <div class="input-group">
+                    <label for="contact-name">Nombre Comercial</label>
+                    <input type="text" id="contact-name" required>
+                </div>
+                <div class="input-group">
+                    <label for="tipo-tela">Línea de Interés</label>
+                    <select id="tipo-tela">
+                        <option value="">-- SELECCIONE --</option>
+                        <option value="algodon">Algodón Pima</option>
+                        <option value="lino">Lino Europeo</option>
+                        <option value="seda">Seda Natural</option>
+                    </select>
+                </div>
+                <div class="input-group">
+                    <label for="contact-message">Mensaje / Detalles del Pedido</label>
+                    <textarea id="contact-message" rows="4" required placeholder="Especifica metros o cantidades..."></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Enviar Solicitud</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 Textiles del Mundo S.A. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
